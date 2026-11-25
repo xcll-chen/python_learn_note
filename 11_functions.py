@@ -76,14 +76,14 @@ person("Alice", 25, city="Beijing", job="Engineer")
 ##因为给变量以及函数命名很痛苦，切容易冲突。所以每个python文件下都代表一个模块
 #通过import导入模块利用模块名.函数名来区分函数
 
-import module1
-import module2
+import greeting
+import farewell
 
-module1.foo()  # 调用module1模块中的foo函数
-module2.foo()  # 调用module2模块中的foo函数
+greeting.foo()  # 调用greeting模块中的foo函数
+farewell.foo()  # 调用farewell模块中的foo函数
 
 #当然也可以直接导入需要的函数，
-from module1 import foo as foo1
-from module2 import foo as foo2 
-foo1()  # 调用module1模块中的foo函数
-foo2()  # 调用module2模块中的foo函数
+from greeting import foo as foo1
+from farewell import foo as foo2 
+foo1()  # 调用greeting模块中的foo函数
+foo2()  # 调用farewell模块中的foo函数
